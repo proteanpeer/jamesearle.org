@@ -9,6 +9,7 @@ James Earle's personal site: plain HTML and CSS, with no build step, no framewor
 | `/` | `index.html` (home page with the section tiles) |
 | `/anc/` | `anc/index.html` |
 | `/anc/tracker/` | `anc/tracker/index.html` (the ANC Tracker; `/anc/voices/`, `/anc/choices/`, `/anc/umcdev/` forward to its sections) |
+| `/anc/tracker/log/` | `anc/tracker/log/index.html` (finished tasks moved off the tracker) |
 | `/cv/` | `cv/index.html` (the "Career" page; the old Google Sites address is kept so existing links work) |
 | `/portfolio/` | `portfolio/index.html` |
 | `/community/` | `community/index.html` |
